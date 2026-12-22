@@ -1,12 +1,19 @@
+
 {
   "name": "jj-powergrades-store",
   "version": "1.0.0",
   "private": true,
   "description": "JJ PowerGrades digital storefront",
   "main": "server.js",
-  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
-  "engines": {"node": ">=20"},
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.700.0",
     "connect-pg-simple": "^10.0.0",
     "pg": "^8.13.1",
     "dotenv": "^16.4.5",
